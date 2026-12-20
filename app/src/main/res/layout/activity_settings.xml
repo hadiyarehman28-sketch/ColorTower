@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/retro_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚙ SETTINGS"
+            android:textSize="34sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="#29253D"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Make it your game."
+            android:textSize="16sp"
+            android:textColor="#675D72"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="CHOOSE YOUR LEVEL"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#29253D"/>
+
+        <RadioGroup
+            android:id="@+id/difficultyGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp">
+
+            <RadioButton
+                android:id="@+id/radioEasy"
+                android:layout_width="match_parent"
+                android:layout_height="65dp"
+                android:background="@drawable/retro_mint"
+                android:padding="15dp"
+                android:buttonTint="#29253D"
+                android:text="☺ EASY — Relaxed"
+                android:textColor="#29253D"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+            <RadioButton
+                android:id="@+id/radioNormal"
+                android:layout_width="match_parent"
+                android:layout_height="65dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/retro_yellow"
+                android:padding="15dp"
+                android:buttonTint="#29253D"
+                android:text="★ NORMAL — Balanced"
+                android:textColor="#29253D"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+            <RadioButton
+                android:id="@+id/radioHard"
+                android:layout_width="match_parent"
+                android:layout_height="65dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/retro_coral"
+                android:padding="15dp"
+                android:buttonTint="#29253D"
+                android:text="⚡ HARD — Challenge"
+                android:textColor="#29253D"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="GAME PREFERENCES"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#29253D"/>
+
+        <Switch
+            android:id="@+id/switchSound"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/retro_white"
+            android:padding="16dp"
+            android:text="Sound Effects"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#29253D"/>
+
+        <Switch
+            android:id="@+id/switchVibration"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/retro_white"
+            android:padding="16dp"
+            android:text="Vibration"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#29253D"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/retro_purple"
+            android:stateListAnimator="@null"
+            android:text="BACK TO MENU"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#29253D"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/retro_background"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CT / PLAY STUDIO"
+            android:textColor="#29253D"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:textSize="13sp"/>
+
+        <FrameLayout
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:layout_marginTop="12dp">
+
+            <ImageView
+                android:id="@+id/gameLogo"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_gravity="center"
+                android:src="@drawable/game_logo"
+                android:contentDescription="Color Tower logo"/>
+
+            <View
+                android:id="@+id/jumpBall"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:background="@drawable/retro_ball"/>
+
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="COLOR"
+            android:textSize="50sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="#29253D"
+            android:rotation="-5"
+            android:includeFontPadding="false"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TOWER!"
+            android:textSize="50sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="#8775ED"
+            android:rotation="-5"
+            android:includeFontPadding="false"/>
+
+        <TextView
+            android:id="@+id/txtBestScore"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/retro_yellow"
+            android:gravity="center"
+            android:text="★ BEST SCORE: 0"
+            android:textColor="#29253D"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/retro_mint"
+            android:stateListAnimator="@null"
+            android:text="▶ LET'S PLAY"
+            android:textColor="#29253D"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/retro_blue"
+            android:stateListAnimator="@null"
+            android:text="⚙ SETTINGS"
+            android:textColor="#29253D"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnSkins"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/retro_purple"
+            android:stateListAnimator="@null"
+            android:text="◆ BALL SHOP"
+            android:textColor="#29253D"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/retro_coral"
+            android:stateListAnimator="@null"
+            android:text="EXIT GAME"
+            android:textColor="#29253D"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="TAP • JUMP • MATCH"
+            android:textColor="#675D72"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

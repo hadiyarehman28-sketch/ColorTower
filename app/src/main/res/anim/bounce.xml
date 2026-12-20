@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Defines a set of animations -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Scales the view from small size to full size -->
+    <scale
+        android:fromXScale="0.3"
+        android:toXScale="1"
+        android:fromYScale="0.3"
+        android:toYScale="1"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:duration="900"
+        android:interpolator="@android:anim/overshoot_interpolator"/>
+
+    <!-- Fades the view from transparent to fully visible -->
+    <alpha
+        android:fromAlpha="0"
+        android:toAlpha="1"
+        android:duration="500"/>
+
+</set>

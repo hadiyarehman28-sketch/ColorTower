@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/retro_background"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CT / PLAY STUDIO"
+        android:textColor="#29253D"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:textSize="14sp"/>
+
+    <FrameLayout
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:layout_marginTop="25dp"
+        android:clipChildren="false">
+
+        <ImageView
+            android:id="@+id/gameLogo"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            android:src="@drawable/game_logo"
+            android:contentDescription="Color Tower logo"/>
+
+        <View
+            android:id="@+id/jumpBall"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="center"
+            android:background="@drawable/retro_ball"/>
+
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="COLOR"
+        android:textSize="54sp"
+        android:fontFamily="sans-serif-black"
+        android:textColor="#29253D"
+        android:rotation="-5"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TOWER!"
+        android:textSize="54sp"
+        android:fontFamily="sans-serif-black"
+        android:textColor="#8775ED"
+        android:rotation="-5"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="JUMP INTO THE FUN!"
+        android:textColor="#29253D"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <ProgressBar
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="220dp"
+        android:layout_height="12dp"
+        android:layout_marginTop="30dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#54C8AA"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="GETTING READY..."
+        android:textColor="#675D72"
+        android:textSize="12sp"/>
+
+</LinearLayout>

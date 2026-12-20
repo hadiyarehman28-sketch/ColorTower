@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.ColorTower"
+        parent="@android:style/Theme.Material.Light.NoActionBar">
+
+        <item name="android:windowBackground">#FFF5DF</item>
+        <item name="android:statusBarColor">#FFF5DF</item>
+        <item name="android:navigationBarColor">#FFF5DF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#54C8AA</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+    </style>
+
+    <style name="Theme.ColorTower"
+        parent="Base.Theme.ColorTower"/>
+
+</resources>

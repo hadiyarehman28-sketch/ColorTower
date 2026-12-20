@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Draws the outer circular ring with dark purple color -->
+    <path
+        android:pathData="M100,25 A75,75 0,1 1,100 175 A75,75 0,1 1,100 25"
+        android:strokeWidth="35"
+        android:strokeColor="#29253D"
+        android:fillColor="#00000000"/>
+
+    <!-- Draws the upper-right arc with pink color -->
+    <path
+        android:pathData="M100,25 A75,75 0,0 1,175 100"
+        android:strokeWidth="27"
+        android:strokeColor="#FF4060"
+        android:fillColor="#00000000"/>
+
+    <!-- Draws the lower-right arc with blue color -->
+    <path
+        android:pathData="M175,100 A75,75 0,0 1,100 175"
+        android:strokeWidth="27"
+        android:strokeColor="#008BFF"
+        android:fillColor="#00000000"/>
+
+    <!-- Draws the lower-left arc with green color -->
+    <path
+        android:pathData="M100,175 A75,75 0,0 1,25 100"
+        android:strokeWidth="27"
+        android:strokeColor="#00D69A"
+        android:fillColor="#00000000"/>
+
+    <!-- Draws the upper-left arc with purple color -->
+    <path
+        android:pathData="M25,100 A75,75 0,0 1,100 25"
+        android:strokeWidth="27"
+        android:strokeColor="#B500E8"
+        android:fillColor="#00000000"/>
+
+</vector>
